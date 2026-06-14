@@ -1,0 +1,17 @@
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.csproj.GenerateResource.cache
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.AssemblyInfoInputs.cache
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.AssemblyInfo.cs
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.csproj.CoreCompileInputs.cache
+C:\Users\Aomori\Downloads\322\Puzzle\bin\Debug\net8.0-windows\Puzzle.exe
+C:\Users\Aomori\Downloads\322\Puzzle\bin\Debug\net8.0-windows\Puzzle.deps.json
+C:\Users\Aomori\Downloads\322\Puzzle\bin\Debug\net8.0-windows\Puzzle.runtimeconfig.json
+C:\Users\Aomori\Downloads\322\Puzzle\bin\Debug\net8.0-windows\Puzzle.dll
+C:\Users\Aomori\Downloads\322\Puzzle\bin\Debug\net8.0-windows\Puzzle.pdb
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.dll
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\refint\Puzzle.dll
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.pdb
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.genruntimeconfig.cache
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\ref\Puzzle.dll
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.MenuForm.resources
+C:\Users\Aomori\Downloads\322\Puzzle\obj\Debug\net8.0-windows\Puzzle.PuzzleBox.resources
